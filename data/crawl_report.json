@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-28T02:52:21",
+ "run_at": "2026-11-29T01:28:42",
  "results": [
   {
    "institution": "jto",
@@ -60,7 +60,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "고시공고: 0건 진단: 응답 366자, title='no-title', 링크 0개"
+    "고시공고: 0건 진단: 응답 367자, title='no-title', 링크 0개"
    ]
   },
   {
@@ -68,13 +68,13 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "고시공고: 0건 진단: 응답 401자, title='no-title', 링크 0개"
+    "고시공고: 0건 진단: 응답 402자, title='no-title', 링크 0개"
    ]
   },
   {
    "institution": "jjedu",
    "found": 34,
-   "new": 8,
+   "new": 0,
    "errors": []
   },
   {
@@ -82,7 +82,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "공지·입찰: 0건 진단: 응답 401자, title='no-title', 링크 0개"
+    "공지·입찰: 0건 진단: 응답 402자, title='no-title', 링크 0개"
    ]
   },
   {
@@ -154,7 +154,7 @@
   {
    "institution": "bizinfo",
    "found": 70,
-   "new": 3,
+   "new": 0,
    "errors": []
   },
   {

@@ -1,102 +1,6 @@
 {
- "updated_at": "2026-11-28T02:58:23",
+ "updated_at": "2026-11-29T01:33:56",
  "items": [
-  {
-   "id": "d5b51a7f5ebb",
-   "institution": "기후에너지환경부",
-   "institution_short": "기후에너지환경부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "UNFCCC COP31 한국홍보관 부대행사 참여 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125329",
-   "posted_at": "2026-08-11",
-   "summary": "<p>제31차 유엔기후변화협약 당사국총회(COP31) 한국홍보관 부대행사 참여기업 모집 공고 사항을 안내합니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;기후변화 관련 정부산하기관, 산ㆍ학ㆍ연 및 NGO 등</p><p><br></p><p style=\"line-height: 1.8;\">☞ COP31 계기 기후 공동 행동ㆍ실행, 에너지전환 관련 부대행사, 기술 전시 등을 통한 우리나라의 기후위기 대응 활동 대외 홍보 지원</p>",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-13",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "nonprofit"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-08-30",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "9f8ad5d5bb8b",
-   "institution": "기후에너지환경부",
-   "institution_short": "기후에너지환경부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "UNFCCC COP31 한국홍보관 기술전시 참여 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125325",
-   "posted_at": "2026-08-11",
-   "summary": "<p>제31차 유엔기후변화협약 당사국총회(COP31) 한국홍보관 기술전시 참여기업 모집 공고 사항을 안내합니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;순환경제 및 저탄소 경제 실현을 위한 분야별 국내 녹색기술을 보유한 기업 및 기관</p><p style=\"line-height: 1.8;\">-&nbsp;(기술분야) AI활용 디지털 탄소중립, 유망 기후기술, 우수 환경기술 등</p><p><br></p><p style=\"line-height: 1.8;",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-13",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-08-30",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.25,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "7493c50d6987",
-   "institution": "과학기술정보통신부",
-   "institution_short": "과학기술정보통신부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 판로확대 지원 참여 소상공인 모집(쇼핑몰 통합관리ㆍ입점ㆍ판매대행 지원(셀러허브)) 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125324",
-   "posted_at": "2026-08-11",
-   "summary": "<p>소상공인의 판로 확대와 매출 성장을 위해 쇼핑몰 통합관리 솔루션을 지원하는 「2026년 판로확대 지원」 사업을 다음과 같이 공고하오니 많은 관심과 참여 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;온라인 판로 확대를 희망하는 소상공인</p><p style=\"line-height: 1.8;\">-&nbsp;대표자 제외 상시 근로자 수 5인 또는 10인 미만의 소상공인</p><p style=\"line-height: 1.8;\">-&nbsp;공고",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-13",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "small_biz"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-08-30",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
   {
    "id": "641fb967fba2",
    "institution": "산업통상부",
@@ -32308,7 +32212,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1487272&command=update&fileSid=1424746"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-28",
    "ev": 2,
    "sectors": [
@@ -53204,7 +53108,7 @@
      "url": "https://jejucci.korcham.net/file/dext5uploaddata/2026/[붙임 1] 2026 '선물하는 문화 함께하는 문화' 지원 캠페인 사업 안내 및 신청서.hwp"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53240,7 +53144,7 @@
    "posted_at": "2026-09-29",
    "summary": "미세먼지\n좋음\n16㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n설문조사\n공사소개\n제주",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53279,7 +53183,7 @@
      "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1569&fidx=2"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53318,7 +53222,7 @@
      "url": "https://www.jiles.or.kr/community/notice/notice.htm?act=download&seq=13070&no=1"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53372,7 +53276,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1482440&command=update&fileSid=1415078"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53426,7 +53330,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1482439&command=update&fileSid=1415073"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53480,7 +53384,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1482438&command=update&fileSid=1415068"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53534,7 +53438,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1482437&command=update&fileSid=1415063"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53584,7 +53488,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1482430&command=update&fileSid=1415052"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-09-29",
    "ev": 2,
    "sectors": [
@@ -53617,7 +53521,7 @@
    "posted_at": "2026-09-29",
    "summary": "미세먼지\n좋음\n26㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n설문조사\n공사소개\n제주",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-02",
    "ev": 2,
    "sectors": [
@@ -53656,7 +53560,7 @@
      "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1569&fidx=2"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-02",
    "ev": 2,
    "sectors": [
@@ -53690,7 +53594,7 @@
    "posted_at": "2026-09-29",
    "summary": "미세먼지\n보통\n63㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n공사소개\n제주관광공사\n",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-03",
    "ev": 2,
    "sectors": [
@@ -53729,7 +53633,7 @@
      "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1569&fidx=2"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-03",
    "ev": 2,
    "sectors": [
