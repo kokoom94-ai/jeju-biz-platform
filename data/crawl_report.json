@@ -1,10 +1,10 @@
 {
- "run_at": "2026-11-29T01:28:42",
+ "run_at": "2026-11-30T02:05:10",
  "results": [
   {
    "institution": "jto",
-   "found": 48,
-   "new": 15,
+   "found": 43,
+   "new": 10,
    "errors": []
   },
   {
@@ -60,7 +60,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "고시공고: 0건 진단: 응답 367자, title='no-title', 링크 0개"
+    "고시공고: 0건 진단: 응답 368자, title='no-title', 링크 0개"
    ]
   },
   {
@@ -68,13 +68,13 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "고시공고: 0건 진단: 응답 402자, title='no-title', 링크 0개"
+    "고시공고: 0건 진단: 응답 403자, title='no-title', 링크 0개"
    ]
   },
   {
    "institution": "jjedu",
-   "found": 34,
-   "new": 0,
+   "found": 36,
+   "new": 7,
    "errors": []
   },
   {
@@ -82,7 +82,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "공지·입찰: 0건 진단: 응답 402자, title='no-title', 링크 0개"
+    "공지·입찰: 0건 진단: 응답 403자, title='no-title', 링크 0개"
    ]
   },
   {
@@ -153,7 +153,7 @@
   },
   {
    "institution": "bizinfo",
-   "found": 70,
+   "found": 69,
    "new": 0,
    "errors": []
   },
