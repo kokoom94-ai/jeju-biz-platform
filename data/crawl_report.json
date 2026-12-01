@@ -1,16 +1,16 @@
 {
- "run_at": "2026-11-30T02:05:10",
+ "run_at": "2026-12-01T09:28:15",
  "results": [
   {
    "institution": "jto",
-   "found": 43,
-   "new": 10,
+   "found": 48,
+   "new": 16,
    "errors": []
   },
   {
    "institution": "jec",
-   "found": 2,
-   "new": 0,
+   "found": 3,
+   "new": 3,
    "errors": []
   },
   {
@@ -40,19 +40,19 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "공지사항: 0건 진단: 응답 151769자, title='제주연구원', 링크 382개"
+    "공지사항: 0건 진단: 응답 155326자, title='제주연구원', 링크 383개"
    ]
   },
   {
    "institution": "jwfri",
    "found": 4,
-   "new": 0,
+   "new": 1,
    "errors": []
   },
   {
    "institution": "jiles",
    "found": 12,
-   "new": 0,
+   "new": 2,
    "errors": []
   },
   {
@@ -60,7 +60,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "고시공고: 0건 진단: 응답 368자, title='no-title', 링크 0개"
+    "고시공고: 0건 진단: 응답 365자, title='no-title', 링크 0개"
    ]
   },
   {
@@ -68,12 +68,12 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "고시공고: 0건 진단: 응답 403자, title='no-title', 링크 0개"
+    "고시공고: 0건 진단: 응답 400자, title='no-title', 링크 0개"
    ]
   },
   {
    "institution": "jjedu",
-   "found": 36,
+   "found": 32,
    "new": 7,
    "errors": []
   },
@@ -82,7 +82,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "공지·입찰: 0건 진단: 응답 403자, title='no-title', 링크 0개"
+    "공지·입찰: 0건 진단: 응답 400자, title='no-title', 링크 0개"
    ]
   },
   {
@@ -96,7 +96,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "사업공고: 0건 진단: 응답 152457자, title='제주창조경제혁신센터', 링크 47개"
+    "사업공고: 0건 진단: 응답 152456자, title='제주창조경제혁신센터', 링크 47개"
    ]
   },
   {
@@ -153,8 +153,8 @@
   },
   {
    "institution": "bizinfo",
-   "found": 69,
-   "new": 0,
+   "found": 72,
+   "new": 13,
    "errors": []
   },
   {
