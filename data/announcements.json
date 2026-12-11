@@ -1,1170 +1,6 @@
 {
- "updated_at": "2026-12-10T09:03:13",
+ "updated_at": "2026-12-11T10:36:22",
  "items": [
-  {
-   "id": "f7aae0f67587",
-   "institution": "산림청",
-   "institution_short": "산림청",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 2차 해외산림자원개발 이차보전 사업 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125237",
-   "posted_at": "2026-08-07",
-   "summary": "<p>「해외농업ㆍ산림자원 개발협력법」 제25조, 「산림사업종합자금 운용규정」, 「산림사업종합자금 이차보전 규정」에 따라 ‘2026년 해외산림자원개발 이차보전 사업’을 다음과 같이 공고합니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞「해외농업ㆍ산림자원 개발협력법」제2조 규정에 의한 해외산림자원을 개발하기 위하여 같은 법 제7조 규정에 의하여 해외산림자원개발 사업계획 신고가 수리된 자<br></p><p style=\"line-height: 1.8;\">※ 자세한 지",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-07",
-   "sectors": [
-    "loan"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "loan_guarantee"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.6,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "627d038df7f2",
-   "institution": "산업통상부",
-   "institution_short": "산업통상부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 2차 로봇산업기술개발사업 신규지원 대상과제 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125461",
-   "posted_at": "2026-08-14",
-   "summary": "<p>2026년도 제2차 로봇산업기술개발사업 신규 지원대상 연구개발과제를 다음과 같이 공고하오니 수행하고자 하는 자는 신청하여 주시기 바랍니다.&nbsp;</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;기업, 대학, 연구기관, 연구조합, 사업자단체, 의료기관 등</p><p style=\"line-height: 1.8;\">-「산업기술혁신촉진법」제11조 제2항 및 같은 법 시행령 제11조,「산업기술혁신사업 공통 운영요령」제2조제1항제3호, 제4호 및 제4의2호",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-15",
-   "sectors": [
-    "tech"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "3bf261d00262",
-   "institution": "과학기술정보통신부",
-   "institution_short": "과학기술정보통신부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 마이데이터 컨설팅 및 교육 지원 사업 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125613",
-   "posted_at": "2026-08-20",
-   "summary": "<p>마이데이터 서비스 기획, 사업화 등을 추진하는 기업ㆍ개인데이터 보유ㆍ활용기관의 마이데이터 비즈니스 경쟁력 제고를 지원하기 위한 「2026년 마이데이터 컨설팅 및 교육」 지원 사업을 아래와 같이 안내합니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ 마이데이터 활용 서비스를 준비ㆍ운영 중이거나 보유한 기업ㆍ개인 데이터 기반 사업화를 추진하는 기업 및 기관</p><p style=\"line-height: 1.8;\">※ 국가ㆍ공공기관, 지자체, 대ㆍ중소ㆍ중견기업",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-20",
-   "sectors": [
-    "edu"
-   ],
-   "company_types": [
-    "nonprofit",
-    "general"
-   ],
-   "biz_types": [
-    "education"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.85,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "5e2f8c1a9acb",
-   "institution": "해양수산부",
-   "institution_short": "해양수산부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 예비오션스타 기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125696",
-   "posted_at": "2026-08-21",
-   "summary": "<p>해양수산 유망기업 발굴 및 지원을 위해「2026 예비오션스타 기업」을 모집하고자 하오니 관심 있는 기업들의 많은 참여 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;우수기술력을 바탕으로 높은 성장성이 기대되고 최근 3년간 평균매출액이 100억 원 이상인 기업</p><p style=\"line-height: 1.8;\">-&nbsp;연 매출액 1,000억 원 이상 달성이 기대되는 해양수산 벤처ㆍ스타트업</p><p><br></p><p>☞&nbsp",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-21",
-   "sectors": [
-    "edu"
-   ],
-   "company_types": [
-    "startup"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "17189d73fc62",
-   "institution": "농림축산식품부",
-   "institution_short": "농림축산식품부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 한식 페스타 부스 참가기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125691",
-   "posted_at": "2026-08-21",
-   "summary": "<p>한식진흥원은 한식의 날(10.24)을 기념하여 한식의 다채로운 매력을 알리고자「2026 한식페스타」를 개최합니다. 한식의 가치를 알릴 식품기업의 많은 관심과 참여를 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;한식관련 식품, 식재료, 음료 등 관련 기업 중 행사 취지에 부합하는 홍보ㆍ체험 콘텐츠를 운영할 수 있는 기업</p><p style=\"line-height: 1.8;\">-&nbsp;모집 분야 :&nbsp;한식 및 식품산업과 관련된 ",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-21",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.25,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "ced13d01aacb",
-   "institution": "중소벤처기업부",
-   "institution_short": "중소벤처기업부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 스마트 플래그십 스토어 (소담상회 with LOTTE ON) 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125664",
-   "posted_at": "2026-08-21",
-   "summary": "<p>\"소담상회 with LOTTE ON\"은 중소벤처기업부, 한국중소벤처기업유통원이 함께하는 상생 플랫폼으로 우수한 소상공인 제품에 현대적 기획을 더해 판로 개척과 디지털 전환을 지원하는 O2O 플래그십 스토어 입니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ 지역 특산물을 활용ㆍ가공한 상품을 제조하는 소상공인</p><p style=\"line-height: 1.8;\">- 지역 특산품과 문화를 활용한 굿즈ㆍ리빙ㆍ팬시 상품을 제작하는 소상공인</p><p styl",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-21",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "small_biz"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "7b1c53b2326d",
-   "institution": "제주관광공사",
-   "institution_short": "JTO",
-   "group": 1,
-   "board": "공지사항",
-   "title": "[유관기관협조] 2026년 마이데이터 컨설팅 및 교육 지원 사업 홍보",
-   "url": "https://www.ijto.or.kr/korean/Bd/view.php?btable=notice&bno=1548&p=2&lcate=",
-   "posted_at": "2026-08-25",
-   "summary": "미세먼지\n좋음\n16㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n설문조사\n공사소개\n제주",
-   "attachments": [
-    {
-     "name": "2026년 마이데이터 컨설팅 및 교육 지원 사업 안내문 및 신청서_1.zip",
-     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1548&fidx=1"
-    },
-    {
-     "name": "마이데이터 컨설팅 및 교육 지원사업 홍보물.zip",
-     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1548&fidx=2"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-08-25",
-   "ev": 2,
-   "sectors": [
-    "edu"
-   ],
-   "company_types": [
-    "tourism",
-    "general"
-   ],
-   "biz_types": [
-    "education"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 1.0,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "9b8a1d7f17a5",
-   "institution": "기후에너지환경부",
-   "institution_short": "기후에너지환경부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 녹색금융 우수기업 시상 공모",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125793",
-   "posted_at": "2026-08-25",
-   "summary": "<p>기후에너지환경부와 한국환경산업기술원은 녹색금융 활성화에 현저히 공헌한 기업ㆍ개인을 대상으로 다음과 같이 「2026년 녹색금융 우수기업 시상」 을 공모하오니 많은 참여 부탁드립니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ ’25.8.30.부터 공고 마감일까지 한국형 녹색채권 발행한 기업, 녹색자산유동화증권에 편입된 기업 및 녹색금융 활성화에 기여한 개인</p><p><br></p><p style=\"line-height: 1.8;\">☞ 시상 및 포상 지원<",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-25",
-   "sectors": [
-    "edu"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.25,
-   "needs_review": true,
-   "type": "contest"
-  },
-  {
-   "id": "b7b1a71dfd00",
-   "institution": "제주관광공사",
-   "institution_short": "JTO",
-   "group": 1,
-   "board": "공지사항",
-   "title": "[유관기관협조] 2026년 마이데이터 컨설팅 및 교육 지원 사업 홍보",
-   "url": "https://www.ijto.or.kr/korean/Bd/view.php?btable=notice&bno=1548&p=3&lcate=",
-   "posted_at": "2026-08-25",
-   "summary": "미세먼지\n좋음\n16㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n설문조사\n공사소개\n제주",
-   "attachments": [
-    {
-     "name": "2026년 마이데이터 컨설팅 및 교육 지원 사업 안내문 및 신청서_1.zip",
-     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1548&fidx=1"
-    },
-    {
-     "name": "마이데이터 컨설팅 및 교육 지원사업 홍보물.zip",
-     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1548&fidx=2"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-29",
-   "ev": 2,
-   "sectors": [
-    "edu"
-   ],
-   "company_types": [
-    "tourism",
-    "general"
-   ],
-   "biz_types": [
-    "education"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 1.0,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "33042a1d43c4",
-   "institution": "제주관광공사",
-   "institution_short": "JTO",
-   "group": 1,
-   "board": "공지사항",
-   "title": "[유관기관협조] 2026년 마이데이터 컨설팅 및 교육 지원 사업 홍보",
-   "url": "https://www.ijto.or.kr/korean/Bd/view.php?btable=notice&bno=1548&p=4&lcate=",
-   "posted_at": "2026-08-25",
-   "summary": "미세먼지\n좋음\n6㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n공사소개\n제주관광공사\nC",
-   "attachments": [
-    {
-     "name": "2026년 마이데이터 컨설팅 및 교육 지원 사업 안내문 및 신청서_1.zip",
-     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1548&fidx=1"
-    },
-    {
-     "name": "마이데이터 컨설팅 및 교육 지원사업 홍보물.zip",
-     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1548&fidx=2"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-10-23",
-   "ev": 2,
-   "sectors": [
-    "edu"
-   ],
-   "company_types": [
-    "tourism",
-    "general"
-   ],
-   "biz_types": [
-    "education"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 1.0,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "aa1a08769a99",
-   "institution": "중소벤처기업부",
-   "institution_short": "중소벤처기업부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 WoW! 메이커스 특허출원 지원 공고(메이커스페이스 운영사업)",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125815",
-   "posted_at": "2026-08-26",
-   "summary": "<p>예비 및 초기 창업기업의 우수기술의 외부침해 방지를 지원하여 지식재산의 피해를 예방하고 안정적인 제조 창업과 성장을 도모하고자 「2026년 WoW!메이커스 특허출원 지원」참여기업을 다음과 같이 모집하오니 많은 관심과 참여 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;기술개발이 완료된 예비 창업자 및 업력 3년 미만의 제조 창업기업 (기업 소재지 무관)</p><p style=\"line-height: 1.8;\">-&nbsp;예비창업자 경우 ",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-27",
-   "sectors": [
-    "tech",
-    "startup"
-   ],
-   "company_types": [
-    "startup",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "3d6c9108ad45",
-   "institution": "산업통상부",
-   "institution_short": "산업통상부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 3차 국내기업 글로벌 성장자본 유치지원 Invest KOREA Startup Program(IKSP) 참가기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125814",
-   "posted_at": "2026-08-26",
-   "summary": "<p>KOTRA Invest KOREA에서는 국내시업의 외국인 투자 유치를 지원하기 위한 플랫폼으로서 Invest KOREA Startup Program(IKSP) 사업을 운영하고 있습니다. 해외 투자유치를 희망하는 유망기업을 선정하여 KOTRA 해외무역관을 통한 홍보 및 글로벌 투자가와의 매칭 기회를 제공하는 동 사업에 많은 관심&nbsp; 바랍니다.</p><p><br></p><p>☞&nbsp;외국인투자유치 희망 혁신기술 보유 스타트업, 중소ㆍ중견기업 등</p><p><br></p><p style",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-27",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "small_biz",
-    "startup",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "bcfcd3e49680",
-   "institution": "지식재산처",
-   "institution_short": "지식재산처",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 1차 K-브랜드 정부인증제도 참여기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125892",
-   "posted_at": "2026-08-27",
-   "summary": "<p>해외 K-브랜드 위조상품 유통에 따른 우리기업의 피해를 예방하고 피해 발생 시, 정부가 기업과 함께 대응하기 위한 「2026년 K-브랜드 정부인증제도」의 참여기업 모집을 다음과 같이 공고합니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ 「중소기업기본법」제2조 및 시행령 제3조,「중견기업 성장 촉진 및 경쟁력 강화에 관한 특별법」제2조 및 시행령 제2조에 해당하는 중소ㆍ중견기업</p><p style=\"line-height: 1.8;\">- 사용을 원하는 해",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-29",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "small_biz",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "19bf0b5442e1",
-   "institution": "산업통상부",
-   "institution_short": "산업통상부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "테크패션 시제품ㆍ기술지도(컨설팅) 기술지원 및 고도화 지원사업 프로그램(기술지도 추가모집) 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125889",
-   "posted_at": "2026-08-27",
-   "summary": "<p>한국생산기술연구원(주관기관)과 한국섬유개발연구원, 한국섬유산업연합회에서는 온디맨드 섬유패션산업 실현을 위한 지능형 마이크로팩토리 제조혁신 모델을 산업계에 보급ㆍ확산하는 사업을 추진하고 있습니다. 본 사업의 일환으로 테크패션 제품 관련 기업을 대상으로 빠른 시장출시 및 사업화(제품화) 지원을 위한 프로그램을 운영하고 있으며, 테크패션 시제품 제작 지원사업을 통해 가능성을 보여준 기업을 대상으로, 제품의 기술ㆍ디자인ㆍ시장 경쟁력 향상을 위한 ‘고도화 지원’을 수행하고 있습니다. 본 사업에 참여를",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-08-29",
-   "sectors": [
-    "tech",
-    "fund",
-    "edu"
-   ],
-   "company_types": [
-    "startup"
-   ],
-   "biz_types": [
-    "grant",
-    "education"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.85,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "ab872f45edc2",
-   "institution": "과학기술정보통신부",
-   "institution_short": "과학기술정보통신부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 AI 기반 주파수 간섭분석 및 전파예측기술 개발사업 신규지원 대상과제 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125947",
-   "posted_at": "2026-08-31",
-   "summary": "<p>2026년도 AI 기반 주파수 간섭분석 및 전파예측기술개발사업 신규지원 대상과제를 다음과 같이 재공고하오니 동 사업에 참여를 희망하는 기관(기업) 등은 관련 규정 및 절차에 따라 신청하여 주시기 바랍니다.</p><p><br></p><p>☞&nbsp;기업, 대학, 연구기관, 연구조합, 사업자단체 등 관련 규정에 해당되는 기관</p><p><br></p><p>☞&nbsp;(차세대통신) AI 기반 차세대 주파수 간섭분석 기술개발&nbsp;연구개발비 지원</p>",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-01",
-   "sectors": [
-    "tech"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "701f917b4fde",
-   "institution": "문화체육관광부",
-   "institution_short": "문화체육관광부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 한국영화 첨단제작 집중지원 2회차 사업 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126004",
-   "posted_at": "2026-09-01",
-   "summary": "<p>영화산업 침체로 위축된 제작환경 속에서 기술 집약도가 높은 한국영화의 기술 수준을 제고함으로써 한국영화 산업 경쟁력 회복 도모해드리는 사업입니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞「영화 및 비디오물의 진흥에 관한 법률」에 따른 영화제작업자 또는「애니메이션산업 진흥에 관한 법률」에 따른 애니메이션제작업자로, 사업자등록증과 영화제작업 신고증(또는 애니메이션제작업신고증)을 발급받은 법인사업자</p><p style=\"line-height: 1.8;\">-",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-01",
-   "sectors": [
-    "edu"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "70b4a46716b5",
-   "institution": "식품의약품안전처",
-   "institution_short": "식품의약품안전처",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 디지털의료제품 SBOM 제작 지원사업(전자적 침해행위의 예방 및 확산 방지를 위한 규제지원) 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126074",
-   "posted_at": "2026-09-02",
-   "summary": "<p>디지털의료제품 규제지원센터에서 디지털의료제품 내 취약점 발견 및 공급망 위협 대응에 필요한 SBOM 제작 지원을 위해 붙임과 같이 공고합니다.</p><p><br></p><p>☞ 디지털의료 분야 기업</p><p><br></p><p>☞&nbsp;디지털의료기기제조업자 SBOM 제작 지원</p>",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-03",
-   "sectors": [
-    "tech",
-    "fund"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.6,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "e957d300b148",
-   "institution": "산업통상부",
-   "institution_short": "산업통상부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 첨단제조기술(AI-DfAM) 기반 모빌리티 제조 혁신거점 조성사업 기술지원 수요기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126070",
-   "posted_at": "2026-09-02",
-   "summary": "<p>AI, DfAM 및 적층제조 등 첨단제조기술의 활용이 확대됨에 따라 모빌리\r\n티 산업에서도 제품 설계ㆍ개발 및 제조방식의 혁신이 가속화되고 있습니\r\n다. 첨단제조기술(AI-DfAM)을 활용한 모빌리티 부품기업의 제조공정 혁신을 촉진하고, 미래 제조환경 변화에 대한 대응역량 및 기술경쟁력 강화를 \r\n지원하고자 2026년도 기술지원 수요기업을 다음과 같이 모집하오니 관련 \r\n기업의 많은 관심과 참여 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbs",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-03",
-   "sectors": [
-    "tech"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.25,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "33215e1bbe05",
-   "institution": "산업통상부",
-   "institution_short": "산업통상부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 AI선박 기자재 및 첨단부품 실증지원사업 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126050",
-   "posted_at": "2026-09-02",
-   "summary": "<p>울산과학기술원(UNIST), (재)울산테크노파크(UTP), 한국화학융합시험연구원(KTR), 선박해양플랜트연구소(KRISO)에서는 산업통상자원부와 울산광역시가 지원하는 「AI선박 기자재 및 첨단부품 실증지원센터구축」사업의 일환으로 AI선박 기자재 및 첨단 복합소재ㆍ부품 분야의 기술 경쟁력 강화와 사업화를 지원하기 위하여 다음과 같이 기업지원사업을 공고하오니, 참여를 희망하는 기업에서는 관련 절차에 따라 신청하여 주시기 바랍니다.</p><p><br></p><p style=\"line-height:",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-03",
-   "sectors": [
-    "tech",
-    "fund"
-   ],
-   "company_types": [
-    "small_biz",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.85,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "20efbf825d9f",
-   "institution": "제주평생교육장학진흥원",
-   "institution_short": "JILES",
-   "group": 2,
-   "board": "공지사항",
-   "title": "2026년 제주청년센터 언어교류 프로그램 [글로벌 괸당 만들기] 참여자 모집 안내",
-   "url": "https://www.jiles.or.kr/community/notice/othernews.htm?act=view&seq=12998",
-   "posted_at": "2026-09-03",
-   "summary": "공지사항\n제주평생교육장학진흥원을 소개합니다.\n공지사항\n유관기관 소식\n유관기관 소식\n타기관 소식2021 게시물 상세보기\n제  목\n2026년 제주청년센터 언어교류 프로그램 [글로벌 괸당 만들기] 참여자 모집 안내\n작성일\n2026-09-03\n조회수\n12 회\n담당자\n관리자\n담당부서\n첨  부\n포스터 A2.png (420 KBytes)\n2026년 제주청년센터 언어교류 프로그램 [글로벌 괸당 만들기] 참여자 모집을 다음과 같이 안내드립니다.\n낯선 사람들에서, 우리로 — 글로벌 괸당 만들기\n혹시 영어로 대화할 ",
-   "attachments": [
-    {
-     "name": "포스터 A2.png (420 KBytes)",
-     "url": "https://www.jiles.or.kr/community/notice/othernews.htm?act=download&seq=12998&no=1"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-03",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "youth"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": 19,
-   "age_max": 39,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.65,
-   "needs_review": false,
-   "type": "recruit"
-  },
-  {
-   "id": "22c3e8442e0b",
-   "institution": "제주특별자치도교육청",
-   "institution_short": "교육청",
-   "group": 3,
-   "board": "교육청공고",
-   "title": "2026학년도 서귀포초등학교병설유치원 특수교육자원봉사자 공고",
-   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1479043",
-   "posted_at": "2026-09-03",
-   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2026학년도 서귀포초등학교병설유치원 특수교육자원봉사자 공고 채용공고 상세정보\n제목\n2026학년도 서귀포초등학교병설유치원 특수교육자원봉사자 공고\n학교(부서)명\n서귀포초등학교병설유치원\n작성일\n2026-09-03\n공고구분\n채용공고\n연락처\n064-735-4200(내선4)\n직종구분\n기간제교원\n접수상태\n대기중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명",
-   "attachments": [
-    {
-     "name": "2026 유치원 특수교육자원봉사자 위촉 계획 및 모집공고.hwpx (84 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1479043&command=update&fileSid=1410966"
-    },
-    {
-     "name": "2026학년도 2학기 특수교육 자원봉사자 지원서 및 자기 소개서 양식.hwpx (49 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1479043&command=update&fileSid=1410967"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-03",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "서귀포시",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "recruit"
-  },
-  {
-   "id": "ff6133ba3dbc",
-   "institution": "지식재산처",
-   "institution_short": "지식재산처",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 2차 지식재산처 우수특허기반 혁신제품 지정기간 연장 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126140",
-   "posted_at": "2026-09-03",
-   "summary": "<p>「조달사업에 관한 법률 시행령」제33조 제3항 및 재정경제부 훈령 「혁신제품 지정 및 구매촉진 등에 관한 규정」제13조에 따라 아래와 같이 ‘2026년 지식재산처 우수특허기반 혁신제품 지정기간 2차연장 공고’ 일정을 안내하오니, 지정기간 연장을 희망하는 혁신제품 지정 기업은 관련 규정 및 아래의 내용을 반드시 확인하신 후 신청하여 주시기 바랍니다.</p><div><br></div><div style=\"line-height: 1.8;\">☞&nbsp;지식재산처 우수특허기반 혁신제품 보유기업</d",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-03",
-   "sectors": [
-    "tech"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "2a2874302fec",
-   "institution": "지식재산처",
-   "institution_short": "지식재산처",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 4차 수출 도전기업 IP위험 대응역량 강화사업 위험대응 유형 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126113",
-   "posted_at": "2026-09-03",
-   "summary": "<p>수출 도전기업의 안정적인 해외진출과 수출활성화 도모를 위한 「수출 도전기업 IP위험 대응역량 강화사업」위험대응 유형 4차 모집을 다음과 같이 공고합니다</p><p><br></p><p>☞&nbsp;위험진단 유형 지원기업</p><p><br></p><p>☞&nbsp;위험진단에서 확인된 IP위험을 해소하는 대응전략 지원(최대 사업비 14,000,000원 지원)</p>",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-03",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.25,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "cb8d78ea52a8",
-   "institution": "산업통상부",
-   "institution_short": "산업통상부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "1단계 1차년도 e-다목적차량 주행안정성 성능평가 기반구축 사업 기업 모집 공고(미래차 탑재모듈 상용화 기반구축)",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126107",
-   "posted_at": "2026-09-03",
-   "summary": "<p>광주미래차모빌리티진흥원, 한국자동차연구원에서 수행하고 있는 「2026년 e-다목적차량 주행 안정성 성능평가 기반구축」 사업의 일환으로 미래차 탑재모듈 및 핵심 부품의 개발과 고급화를 통한 기술ㆍ사업화 경쟁력 강화를 위해, 대상 기업을 모집하오니 관심 있는 기업의 많은 신청 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;e-PBV 관련 부품기업 또는 전ㆍ후방 연관 기업</p><p><br></p><p style=\"line-height: 1.8",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-03",
-   "sectors": [
-    "tech"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "education"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.6,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "fba582c22cdb",
-   "institution": "제주특별자치도",
-   "institution_short": "제주특별자치도",
-   "group": 3,
-   "board": "기업마당",
-   "title": "[제주] 2026년 4차 지식재산 긴급지원 사업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126162",
-   "posted_at": "2026-09-04",
-   "summary": "<p>지역 중소기업에 맞춤형 지식재산 서비스를 지원하는 ‘지식재산 긴급지원’ 사업을 다음과 같이 공고하오니 사업에 참여하고자 하는 기업의 많은 신청 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ 제주소재 중소기업 (「중소기업 기본법」 제2조 및 동법 시행령 제3조에 의거)</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;기업 당 2,000만원 이내 지원</p><p style=\"line-height: 1.8;\">-",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-04",
-   "sectors": [
-    "tech"
-   ],
-   "company_types": [
-    "small_biz",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "c832568ae4ab",
-   "institution": "제주특별자치도교육청",
-   "institution_short": "교육청",
-   "group": 3,
-   "board": "교육청공고",
-   "title": "2026학년도 한마음초등학교 특수교육자원봉사자 모집 공고",
-   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1479401",
-   "posted_at": "2026-09-07",
-   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2026학년도 한마음초등학교 특수교육자원봉사자 모집 공고 채용공고 상세정보\n제목\n2026학년도 한마음초등학교 특수교육자원봉사자 모집 공고\n학교(부서)명\n한마음초등학교\n작성일\n2026-09-07\n공고구분\n채용공고\n연락처\n064-780-2300\n직종구분\n자원봉사자\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당과목(업무)\n특수교육",
-   "attachments": [
-    {
-     "name": "2026학년도 특수교육자원봉사자 모집 공고(공고용).hwp (93 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1479401&command=update&fileSid=1411482"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-07",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "recruit"
-  },
-  {
-   "id": "8dceb785eef3",
-   "institution": "제주특별자치도교육청",
-   "institution_short": "교육청",
-   "group": 3,
-   "board": "교육청공고",
-   "title": "2026학년도 서귀포온성학교 기간제 특수교육실무원 채용 공고",
-   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1479384",
-   "posted_at": "2026-09-07",
-   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2026학년도 서귀포온성학교 기간제 특수교육실무원 채용 공고 채용공고 상세정보\n제목\n2026학년도 서귀포온성학교 기간제 특수교육실무원 채용 공고\n학교(부서)명\n서귀포온성학교\n작성일\n2026-09-07\n공고구분\n채용공고\n연락처\n064-760-8030\n직종구분\n기간제 교육공무직원\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n2 명\n담당과목",
-   "attachments": [
-    {
-     "name": "260907 기간제 특수교육실무원 채용 공고.hwp (171 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1479384&command=update&fileSid=1411465"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-07",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "서귀포시",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "hiring"
-  },
-  {
-   "id": "92179af2c904",
-   "institution": "제주특별자치도교육청",
-   "institution_short": "교육청",
-   "group": 3,
-   "board": "교육청공고",
-   "title": "2026학년도 하원초등학교 교육활동봉사자 위촉 공고(3차)",
-   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1479556",
-   "posted_at": "2026-09-08",
-   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2026학년도 하원초등학교 교육활동봉사자 위촉 공고(3차) 채용공고 상세정보\n제목\n2026학년도 하원초등학교 교육활동봉사자 위촉 공고(3차)\n학교(부서)명\n하원초등학교\n작성일\n2026-09-08\n공고구분\n채용공고\n연락처\n064-735-7813\n직종구분\n자원봉사자\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n2 명\n담당과목(업무)\n교육복",
-   "attachments": [
-    {
-     "name": "2026 교육활동봉사자 위촉 공고(3차)908.hwp (137 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1479556&command=update&fileSid=1411678"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-08",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "recruit"
-  },
-  {
-   "id": "408ee11c7f3e",
-   "institution": "농림축산식품부",
-   "institution_short": "농림축산식품부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 반려동물 연관산업 온라인 플랫폼 큐텐재팬 입점기업 모집 연장 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126271",
-   "posted_at": "2026-09-08",
-   "summary": "<p>2026년 반려동물 연관산업 온라인 플랫폼 입점 기업을 모집하오니 많은 지원 부탁드립니다. 자세한 내용은 공고문 확인 부탁드립니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;국내 반려동물 연관산업 제조ㆍ수출 기업</p><p style=\"line-height: 1.8;\">- 대상품목 : 펫푸드, 펫테크(스마트 기기, 일반용품 등), 펫헬스케어(시약, 진단키트 등)</p><p><br></p><p>☞&nbsp;입점지원 및 K-Pet 특별 기획전 운영",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-08",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.25,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "82b7d10bb2ac",
-   "institution": "제주특별자치도교육청",
-   "institution_short": "교육청",
-   "group": 3,
-   "board": "교육청공고",
-   "title": "(긴급) 2026학년도 2학기 동광초등학교 교육활동봉사자 모집 공고",
-   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1480337",
-   "posted_at": "2026-09-10",
-   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n(긴급) 2026학년도 2학기 동광초등학교 교육활동봉사자 모집 공고 채용공고 상세정보\n제목\n(긴급) 2026학년도 2학기 동광초등학교 교육활동봉사자 모집 공고\n학교(부서)명\n동광초등학교\n작성일\n2026-09-10\n공고구분\n채용공고\n연락처\n064-729-5871\n직종구분\n자원봉사자\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당",
-   "attachments": [
-    {
-     "name": "2026 교육활동봉사자 모집 공고(동광초).hwp (173 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1480337&command=update&fileSid=1412178"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-10",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "recruit"
-  },
-  {
-   "id": "6020c111bcf3",
-   "institution": "제주특별자치도교육청",
-   "institution_short": "교육청",
-   "group": 3,
-   "board": "교육청공고",
-   "title": "2026학년도 외도초등학교 특수교육자원봉사자 모집 공고",
-   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1480253",
-   "posted_at": "2026-09-10",
-   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2026학년도 외도초등학교 특수교육자원봉사자 모집 공고 채용공고 상세정보\n제목\n2026학년도 외도초등학교 특수교육자원봉사자 모집 공고\n학교(부서)명\n외도초등학교\n작성일\n2026-09-10\n공고구분\n채용공고\n연락처\n064-717-5771\n직종구분\n자원봉사자\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당과목(업무)\n특수교육 자원",
-   "attachments": [
-    {
-     "name": "2026학년도 특수교육자원봉사자 위촉 공고문(추가배치).hwp (161 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1480253&command=update&fileSid=1412147"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-10",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "recruit"
-  },
-  {
-   "id": "7162e94fc86b",
-   "institution": "제주특별자치도교육청",
-   "institution_short": "교육청",
-   "group": 3,
-   "board": "교육청공고",
-   "title": "[긴급] 제주서초등학교 기간제 교육공무직원(조리실무사) 공개 채용 공고",
-   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1480215",
-   "posted_at": "2026-09-10",
-   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n[긴급] 제주서초등학교 기간제 교육공무직원(조리실무사) 공개 채용 공고 채용공고 상세정보\n제목\n[긴급] 제주서초등학교 기간제 교육공무직원(조리실무사) 공개 채용 공고\n학교(부서)명\n제주서초등학교\n작성일\n2026-09-10\n공고구분\n채용공고\n연락처\n064-720-7375\n직종구분\n기간제 교육공무직원\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채",
-   "attachments": [
-    {
-     "name": "공고문_제주서초.hwp (70 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1480215&command=update&fileSid=1412128"
-    },
-    {
-     "name": "관련 서식_제주서초.hwp (53 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1480215&command=update&fileSid=1412129"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-10",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "hiring"
-  },
-  {
-   "id": "86464dd75c46",
-   "institution": "제주특별자치도교육청",
-   "institution_short": "교육청",
-   "group": 3,
-   "board": "교육청공고",
-   "title": "제주관광대학교부속유치원 단기대체교사 채용 공고",
-   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1480938",
-   "posted_at": "2026-09-12",
-   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n제주관광대학교부속유치원  단기대체교사 채용 공고 채용공고 상세정보\n제목\n제주관광대학교부속유치원  단기대체교사 채용 공고\n학교(부서)명\n제주관광대학교부속유치원\n작성일\n2026-09-12\n공고구분\n채용공고\n연락처\n064-746-9220\n직종구분\n기간제교원\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당과목(업무)\n담임교사\n접수기간",
-   "attachments": [
-    {
-     "name": "2026학년도제주관광대학교부속유치원단기대체교사채용공고 (2).hwp (132 kb)",
-     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1480938&command=update&fileSid=1412499"
-    }
-   ],
-   "status": "closed",
-   "crawled_at": "2026-09-12",
-   "ev": 2,
-   "sectors": [
-    "etc"
-   ],
-   "company_types": [
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-11",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.4,
-   "needs_review": true,
-   "type": "hiring"
-  },
   {
    "id": "9705dc1107fd",
    "institution": "과학기술정보통신부",
@@ -10530,6 +9366,46 @@
    ],
    "status": "closed",
    "crawled_at": "2026-11-18",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "youth",
+    "tourism",
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-10-07",
+   "always_open": false,
+   "age_min": 19,
+   "age_max": 39,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.65,
+   "needs_review": false,
+   "type": "recruit"
+  },
+  {
+   "id": "7192a42e32b6",
+   "institution": "제주관광공사",
+   "institution_short": "JTO",
+   "group": 1,
+   "board": "공지사항",
+   "title": "[유관기관협조] 숨, 쉼 너의 쉼을 찾아줄게 프로그램 참가자 모집 안내",
+   "url": "https://www.ijto.or.kr/korean/Bd/view.php?btable=notice&bno=1577&p=4&lcate=",
+   "posted_at": "2026-10-06",
+   "summary": "미세먼지\n좋음\n28㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n설문조사\n공사소개\n제주",
+   "attachments": [
+    {
+     "name": "img_1791272068.png",
+     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1577&fidx=1"
+    }
+   ],
+   "status": "closed",
+   "crawled_at": "2026-12-11",
    "ev": 2,
    "sectors": [
     "etc"
@@ -31710,7 +30586,7 @@
    "posted_at": "2026-11-10",
    "summary": "<p>한국장애인고용공단에서「장애인 고용촉진 유공자」를 포상하고자, 아래와 같이 모집하오니 많은 관심과 신청 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;사업주, 장애인 노동자, 업무유공자</p><p style=\"line-height: 1.8;\">※ 자세한 지원대상 공고문 참조&nbsp;</p><p><br></p><p style=\"line-height: 1.8;\">☞ 포상규모 총 34점 지원</p><p style=\"line-height: 1.8",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-11",
    "sectors": [
     "edu"
@@ -31742,7 +30618,7 @@
    "posted_at": "2026-11-13",
    "summary": "<p>한국농수산식품유통공사에서&nbsp;중동 수출 경험이 있는 국내 농식품 수출업체를 대상으로&nbsp;국내산 냉장ㆍ냉동 농산물ㆍ식품 등을 수출시&nbsp;물량국내 집하, LCL 컨테이너 구성 및 목적항까지 해외운송을 지원하는 사업입니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;중동 수출 경험이 있는 국내 농식품 수출업체</p><p style=\"line-height: 1.8;\">- 지원품목 :&nbsp;국내산 냉장ㆍ냉동 농산물ㆍ식품 등</p><p>",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-14",
    "sectors": [
     "market"
@@ -31774,7 +30650,7 @@
    "posted_at": "2026-11-13",
    "summary": "<p>농림축산식품부와 한국농어촌공사에서는 농촌의 미래를 다채롭게 만들고, 농촌 내 다양한 파급효과를 일으킬 수 있는 새로운 농촌 비즈니스 모델 발굴ㆍ육성을 목표로 「2027년 농촌창업 경진대회」를 개최합니다. 농촌의 새로운 미래를 열어갈 혁신적인 아이디어를 가지고 있는 창업가들의 관심과 참여 부탁드립니다.&nbsp;</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;농촌에 기반을 두고 농촌 지역의 다양한 유무형 자원을 활용하여 사업을 운영하는 창업자 또는 예",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-14",
    "sectors": [
     "startup",
@@ -31807,7 +30683,7 @@
    "posted_at": "2026-11-19",
    "summary": "<p>한국장애인고용공단은 중소기업의 기술보호 역량을 높이고 공정한 기술 거래 환경을 조성하기 위해 ‘중소기업 기술자료 임치계약 지원사업’ 참여기업을 아래와 같이 모집하고 있으니 참여를 원하는 중소기업은 신청하여 주시기 바랍니다.</p><p><br></p><p>☞&nbsp;「중소기업기본법」제2조에 따른 중소기업</p><p><br></p><p>☞&nbsp;최대 5년의 양자간 계약에 대한 수수료 전액 지원</p>",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-20",
    "sectors": [
     "tech",
@@ -31841,7 +30717,7 @@
    "posted_at": "2026-11-27",
    "summary": "<p>「2027년 상생협력 실증 프로그램」사업의 본 공고에 앞서 희망기업 참여율 제고, 지원 준비기간 확보 등을 위해 다음과 같이 사업 내용을 사전 공고하오니 사전 신청을 희망하는 기업은 2026.12.10.(목) 18:00 까지 신청하여 주시기 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ 환경 분야 기술을 보유한 공급기업과 관련 설비를 설치하고자 하는 수요기관으로 구성된 컨소시엄(수행기관)</p><p style=\"line-height: 1.8;\">-",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-28",
    "sectors": [
     "tech"
@@ -31873,7 +30749,7 @@
    "posted_at": "2026-11-30",
    "summary": "<p>소상공인의 온라인시장 진출 및 판로 지원을 위한 「2026년 소상공인 온라인 홍보 지원사업」을 다음과 같이 공고하오니, 많은 참여를 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ 온라인 홍보를 희망하는「소상공인기본법」 제2조에 따른 소상공인</p><p style=\"line-height: 1.8;\">※ 자세한 지원대상 공고문 참조</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;제품 키워드, 배너 광고 등 디",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-12-01",
    "sectors": [
     "edu",
@@ -31912,7 +30788,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1487854&command=update&fileSid=1425595"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-12-02",
    "ev": 2,
    "sectors": [
@@ -31950,7 +30826,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1487742&command=update&fileSid=1425418"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-12-02",
    "ev": 2,
    "sectors": [
@@ -31988,7 +30864,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1488803&command=update&fileSid=1426705"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-12-05",
    "ev": 2,
    "sectors": [
@@ -32026,7 +30902,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489352&command=update&fileSid=1427648"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-12-10",
    "ev": 2,
    "sectors": [
@@ -32784,6 +31660,39 @@
    "type": "hiring"
   },
   {
+   "id": "22547ed24930",
+   "institution": "제주에너지공사",
+   "institution_short": "JEC",
+   "group": 1,
+   "board": "공지사항",
+   "title": "[ 채용 ] (제주에너지공사 임원추천위원회 공고 제2026-05호) 제주에너지공사 비상임이사 공개모집 공고 [제주에너지공사 임원추천위원회 공고 제2026-05호] 제주에너지공사 비상임이사 공개모집 공고 「지방공기업법」 등에 따라 제주에너지공사 비상임이사 직위에 대하여 다음과 같이 공개모집을 하오니 전문성과 역량을 지니신 분들의 많은 응모 바랍니다. 2026년 12월 11일 제주에너지공사 임원추천위원회 위원장",
+   "url": "https://www.jejuenergy.or.kr/notify-recruitment-recruitment/4133",
+   "posted_at": "2026-12-11",
+   "summary": "알림마당\n다양한 소식과 정보가 있는\n알림과 소통의 공간\n채용공고\n[제주에너지공사 임원추천위원회 공고 제2026-05호]\n제주에너지공사 비상임이사 공개모집 공고\n「지방공기업법」 등에 따라 제주에너지공사 비상임이사 직위에 대하여 다음과 같이 공개모집을 하오니 전문성과 역량을 지니신 분들의 많은 응모 바랍니다.\n2026년 12월 11일\n제주에너지공사 임원추천위원회 위원장\n목록\n알림마당",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-11",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "recruit"
+  },
+  {
    "id": "0809cec1038b",
    "institution": "산업통상부",
    "institution_short": "산업통상부",
@@ -33444,6 +32353,118 @@
    "type": "support"
   },
   {
+   "id": "c30b4514cff7",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "2026학년도 도련초등학교병설유치원 방학 중 특수교육자원봉사자 모집 공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1489510",
+   "posted_at": "2026-12-11",
+   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2026학년도 도련초등학교병설유치원 방학 중 특수교육자원봉사자 모집 공고 채용공고 상세정보\n제목\n2026학년도 도련초등학교병설유치원 방학 중 특수교육자원봉사자 모집 공고\n학교(부서)명\n도련초등학교\n작성일\n2026-12-11\n공고구분\n채용공고\n연락처\n064-754-9581\n직종구분\n자원봉사자\n접수상태\n대기중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n",
+   "attachments": [
+    {
+     "name": "2026학년도 유치원 겨울방학 중 특수교육자원봉사자 모집 공고.pdf (138 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489510&command=update&fileSid=1427875"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-16",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "recruit"
+  },
+  {
+   "id": "c935ee3628c4",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "[변경공고]물메초등학교 건물 외부 도색 공사 수의 계약 안내 공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1489483",
+   "posted_at": "2026-12-11",
+   "summary": "입찰공고\n홈\n정보공개\n계약정보공개\n입찰정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n입찰공고\n나라장터(G2B) 입찰공고\n새창으로 열림\n공공급식플랫폼 입찰공고\n새창으로 열림\n[변경공고]물메초등학교 건물 외부 도색 공사 수의 계약 안내 공고\n김수정\n10회\n2026-12-11\n수의(소액)-2인이상 견적제출\n[변경공고][외부도색공사]수의계약안내공고문_20261210.hwp (226 kb)\n[외부도색공사]물량(공종,동별)내역서.xlsx (387 kb)\n1. 공고명:[변경공고]물메초등학교 건",
+   "attachments": [
+    {
+     "name": "[변경공고][외부도색공사]수의계약안내공고문_20261210.hwp (226 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489483&command=update&fileSid=1427832"
+    },
+    {
+     "name": "[외부도색공사]물량(공종,동별)내역서.xlsx (387 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489483&command=update&fileSid=1427833"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "bid"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "bid"
+   ],
+   "apply_end": "2026-12-16",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.75,
+   "needs_review": false,
+   "type": "bid"
+  },
+  {
+   "id": "13c217536120",
+   "institution": "산업통상부",
+   "institution_short": "산업통상부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2027년 미국 라스베가스 국제방송장비전시회 (NAB 2027) 한국관 참가기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128346",
+   "posted_at": "2026-12-11",
+   "summary": "<p>KOTRA와 한국정보통신기술산업협회는 2027년 04월 04일 ~ 04월 07일 (4일간) 미국에서 개최되는 ‘2027 미국 라스베이거스 국제방송장비전시회(NAB 2027)’ 한국관 참가기업을 아래와 같이 모집하오니 관심기업들의 많은 신청 바랍니다.&nbsp;</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;‘2027 미국 라스베이거스 국제방송장비전시회(NAB 2027)’ 한국관 참가 희망하는 기업</p><p style=\"line-height: 1.8",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "market"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-16",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "support"
+  },
+  {
    "id": "b395e555e15d",
    "institution": "제주특별자치도교육청",
    "institution_short": "교육청",
@@ -33556,6 +32577,124 @@
    "confidence": 0.4,
    "needs_review": true,
    "type": "recruit"
+  },
+  {
+   "id": "0d4debd7ea72",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "2027년 1월 겨울방학 기초학력 보장 선도학교 강사 모집 공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1489520",
+   "posted_at": "2026-12-11",
+   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2027년 1월 겨울방학 기초학력 보장 선도학교 강사 모집 공고 채용공고 상세정보\n제목\n2027년 1월 겨울방학 기초학력 보장 선도학교 강사 모집 공고\n학교(부서)명\n하원초등학교\n작성일\n2026-12-11\n공고구분\n채용공고\n연락처\n064-735-7811\n직종구분\n강사\n접수상태\n대기중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당과목(업무)\n",
+   "attachments": [
+    {
+     "name": "2027년 1월 하원초등학교 기초학력 보장 선도학교 모집 공고(1211).hwp (63 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489520&command=update&fileSid=1427889"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-17",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "recruit"
+  },
+  {
+   "id": "8e7b03d6decf",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "2027년도 제주관광대학교부속유치원 방과후교사 채용 공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1489484",
+   "posted_at": "2026-12-11",
+   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2027년도 제주관광대학교부속유치원 방과후교사 채용 공고 채용공고 상세정보\n제목\n2027년도 제주관광대학교부속유치원 방과후교사 채용 공고\n학교(부서)명\n제주관광대학교부속유치원\n작성일\n2026-12-11\n공고구분\n채용공고\n연락처\n064-746-9220\n직종구분\n기타\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n0 명\n담당과목(업무)\n방과",
+   "attachments": [
+    {
+     "name": "2027제주관광대학교부속유치원방과후교사채용.hwp (39 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489484&command=update&fileSid=1427834"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-17",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "hiring"
+  },
+  {
+   "id": "61433e702264",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "삼양초등학교 운동장 인조잔디 및 탄성포장재 조성공사 수의계약 안내공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1489481",
+   "posted_at": "2026-12-11",
+   "summary": "입찰공고\n홈\n정보공개\n계약정보공개\n입찰정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n입찰공고\n나라장터(G2B) 입찰공고\n새창으로 열림\n공공급식플랫폼 입찰공고\n새창으로 열림\n삼양초등학교 운동장 인조잔디 및 탄성포장재 조성공사 수의계약 안내공고\n김소연\n15회\n2026-12-11\n수의(소액)-2인이상 견적제출\n삼양초등학교 운동장 인조잔디 및 탄성포장재 조성공사_안내공고문.hwpx (145 kb)\n물량내역서.xls (81 kb)\n삼양초등학교 운동장 인조잔디 및 탄성포장재 조성공사 수의계약",
+   "attachments": [
+    {
+     "name": "삼양초등학교 운동장 인조잔디 및 탄성포장재 조성공사_안내공고문.hwpx (145 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489481&command=update&fileSid=1427829"
+    },
+    {
+     "name": "물량내역서.xls (81 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489481&command=update&fileSid=1427830"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "bid"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "bid"
+   ],
+   "apply_end": "2026-12-17",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.75,
+   "needs_review": false,
+   "type": "bid"
   },
   {
    "id": "cf05a972a6a7",
@@ -34097,6 +33236,44 @@
    "type": "support"
   },
   {
+   "id": "3c1f08a30143",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "2026학년도 제주까리따스유치원 특성화강사 채용 공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1489527",
+   "posted_at": "2026-12-11",
+   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2026학년도 제주까리따스유치원 특성화강사 채용 공고 채용공고 상세정보\n제목\n2026학년도 제주까리따스유치원 특성화강사 채용 공고\n학교(부서)명\n제주까리따스유치원\n작성일\n2026-12-11\n공고구분\n채용공고\n연락처\n064) 702-5425\n직종구분\n강사\n접수상태\n대기중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당과목(업무)\n음악분야\n접수기",
+   "attachments": [
+    {
+     "name": "제2026-22호 제주까리따스유치원 특성화강사(음악) 모집 공고.pdf (74 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489527&command=update&fileSid=1427899"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-18",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "hiring"
+  },
+  {
    "id": "835a85208f06",
    "institution": "제주특별자치도",
    "institution_short": "제주특별자치도",
@@ -34163,6 +33340,39 @@
    "confidence": 0.65,
    "needs_review": false,
    "type": "recruit"
+  },
+  {
+   "id": "872bfa475939",
+   "institution": "산업통상부",
+   "institution_short": "산업통상부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2027년 해외공동물류센터 사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128352",
+   "posted_at": "2026-12-11",
+   "summary": "<p>해외 현지에 독자적으로 물류센터를 구축하기 어려운 중소ㆍ중견기업이 현지 KOTRA 협력물류회사의 창고를 공동으로 이용하는 사업입니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;신청 지역에 물류센터가 필요한, 국내에서 수출 중(예정 포함)인 국내 중소ㆍ중견기업</p><p style=\"line-height: 1.8;\">- 전세계 해외공동물류센터 보유 무역관 소재지역(최대 3개 신청 가능)</p><p style=\"line-height: 1.8;\">※",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "market"
+   ],
+   "company_types": [
+    "small_biz",
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-20",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.5,
+   "needs_review": true,
+   "type": "support"
   },
   {
    "id": "03cdaf9dd68a",
@@ -34433,6 +33643,39 @@
    "gender": "무관",
    "region": "제주 전역",
    "confidence": 0.5,
+   "needs_review": true,
+   "type": "support"
+  },
+  {
+   "id": "eca933b9a2fe",
+   "institution": "지식재산처",
+   "institution_short": "지식재산처",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2027년 태국 방콕 지식재산ㆍ발명ㆍ혁신ㆍ기술 전시회 참가모집 연장 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128356",
+   "posted_at": "2026-12-11",
+   "summary": "<p>국내 우수 발명품의 전시 및 국제 시상 참여를 통해 기술 경쟁력을 알리고, 해외 발명ㆍ혁신 관계자와의 교류를 확대하여 태국을 비롯한 아세안 시장 진출 기반 마련하기 위한 사업입니다. 2027 태국 방콕 국제 지식재산ㆍ발명ㆍ혁신ㆍ기술 전시회 참가 모집을 12월 22일(화) 18시까지 연장하오니 많은 신청 바랍니다.</p><p><br></p><p>☞ 대한민국 기업 및 국민이 발명한 제품으로써 특허ㆍ실용신안ㆍ디자인으로 등록 또는 출원중인 발명품</p><p><br></p><p style=\"line-",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "market",
+    "tech"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-22",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.25,
    "needs_review": true,
    "type": "support"
   },
@@ -34909,6 +34152,39 @@
    "region": "제주 전역",
    "confidence": 0.5,
    "needs_review": true,
+   "type": "support"
+  },
+  {
+   "id": "abb67fc75f4f",
+   "institution": "산업통상부",
+   "institution_short": "산업통상부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2026년 IoT가전 개발 및 데이터분석 수요기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128348",
+   "posted_at": "2026-12-11",
+   "summary": "<p>한국전자정보통신산업진흥회(KEA) 디지털혁신실에서는 \"IoT가전 개발을 준비중이거나 IoT제품은 만들었는데 데이터는 어떻게 써야 할지 막막하다\", \"데이터는 쌓이는데 서비스나 사업으로 연결이 안 된다\" 이런 고민을 가진 기업을 위해 KEA가 IoT 제품 개발부터 데이터 분석ㆍ활용까지 실무 중심으로 무상 지원합니다. 위 지원사업과 관련하여 상담을 희망하시는 기업은 기업 상황에 맞는 지원 가능 여부를 검토 한 후 연락드릴 수 있도록 하겠습니다.&nbsp;</p><p><br></p><p style",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "tech",
+    "edu"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "education"
+   ],
+   "apply_end": "2026-12-30",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.6,
+   "needs_review": false,
    "type": "support"
   },
   {
@@ -35400,8 +34676,7 @@
    "status": "open",
    "crawled_at": "2026-12-10",
    "sectors": [
-    "market",
-    "edu"
+    "market"
    ],
    "company_types": [
     "small_biz",
@@ -35419,6 +34694,44 @@
    "confidence": 0.85,
    "needs_review": false,
    "type": "support"
+  },
+  {
+   "id": "966d9f614fcf",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "남원유치원 조리사 채용 공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1489505",
+   "posted_at": "2026-12-11",
+   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n남원유치원 조리사 채용 공고 채용공고 상세정보\n제목\n남원유치원 조리사 채용 공고\n학교(부서)명\n남원유치원\n작성일\n2026-12-11\n공고구분\n채용공고\n연락처\n064-764-0040\n직종구분\n사립학교 채용\n접수상태\n대기중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당과목(업무)\n조리사\n접수기간\n2026-12-14 부터 2026-12-31 까지",
+   "attachments": [
+    {
+     "name": "남원유치원 조리사 채용 공고.hwp (116 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1489505&command=update&fileSid=1427871"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-31",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "hiring"
   },
   {
    "id": "71f86b19f615",
@@ -35695,6 +35008,114 @@
    "type": "support"
   },
   {
+   "id": "a31ed97d34d0",
+   "institution": "제주평생교육장학진흥원",
+   "institution_short": "JILES",
+   "group": 2,
+   "board": "공지사항",
+   "title": "2027학년도 제주한라대학교 유아교육과 편입학 모집 안내",
+   "url": "https://www.jiles.or.kr/community/notice/othernews.htm?act=view&seq=13248",
+   "posted_at": "2026-12-11",
+   "summary": "공지사항\n제주평생교육장학진흥원을 소개합니다.\n공지사항\n유관기관 소식\n유관기관 소식\n타기관 소식2021 게시물 상세보기\n제  목\n2027학년도 제주한라대학교 유아교육과 편입학 모집 안내\n작성일\n2026-12-11\n조회수\n17 회\n담당자\n관리자\n담당부서\n첨  부\n2027학년도 유아교육과 편입생 모집 리플릿(JPG 최종본).jpg (447 KBytes)\n2027학년도 제주한라대학교 유아교육과 편입학 모집을 아래와 같이 안내드립니다.\n모집 기간: 2026.12.11 ~ 2027.1.20\n주요 내용: 첨부",
+   "attachments": [
+    {
+     "name": "2027학년도 유아교육과 편입생 모집 리플릿(JPG 최종본).jpg (447 KBytes)",
+     "url": "https://www.jiles.or.kr/community/notice/othernews.htm?act=download&seq=13248&no=1"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2027-01-20",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "recruit"
+  },
+  {
+   "id": "50c3337dac2e",
+   "institution": "중소벤처기업부",
+   "institution_short": "중소벤처기업부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2027년 제조기반기업 공정자동화 구축 지원사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128359",
+   "posted_at": "2026-12-11",
+   "summary": "<p>「2027년도 제조기반기업 공정자동화 구축 지원사업」의 지원계획을 다음과 같이 공고하오니, 동 사업 참여를 희망하는 기업은 다음 안내에 따라 신청하시기 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;도입기업-공급기업 컨소시엄</p><p style=\"line-height: 1.8;\">- (도입기업) 국내 제조기업 중 「중소기업기본법」 제2조에 따른 중소기업자 범위에 포함되는 기업</p><div style=\"line-height: 1.8;\">",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "tech",
+    "fund"
+   ],
+   "company_types": [
+    "small_biz",
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2027-01-21",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.85,
+   "needs_review": false,
+   "type": "support"
+  },
+  {
+   "id": "1a2aba28220b",
+   "institution": "중소벤처기업부",
+   "institution_short": "중소벤처기업부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2027년 로봇활용 제조혁신 지원사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128358",
+   "posted_at": "2026-12-11",
+   "summary": "<p>「2027년도 로봇활용 제조혁신 지원사업」을 다음과 같이 공고하오니, 동 사업 참여를 희망하는 기업은 다음 안내에 따라 신청하시기 바랍니다.</p><div><br></div><div style=\"line-height: 1.8;\">☞&nbsp;도입기업-공급기업 컨소시엄</div><div><div style=\"line-height: 1.8;\">- (도입기업) 국내 제조기업 중「중소기업기본법」에 따른 중소기업 및「중견기업 성장촉진 및 경쟁력 강화에 관한 특별법」에 따른 중견기업</div><div ",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "tech",
+    "fund",
+    "edu"
+   ],
+   "company_types": [
+    "small_biz",
+    "general"
+   ],
+   "biz_types": [
+    "grant",
+    "education"
+   ],
+   "apply_end": "2027-01-21",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.85,
+   "needs_review": false,
+   "type": "support"
+  },
+  {
    "id": "19c1f6064cdd",
    "institution": "국방부",
    "institution_short": "국방부",
@@ -35708,8 +35129,7 @@
    "status": "open",
    "crawled_at": "2026-12-10",
    "sectors": [
-    "edu",
-    "bid"
+    "edu"
    ],
    "company_types": [
     "general"
@@ -35758,6 +35178,38 @@
    "region": "제주 전역",
    "confidence": 0.65,
    "needs_review": false,
+   "type": "support"
+  },
+  {
+   "id": "1c0fe1da74cd",
+   "institution": "고용노동부",
+   "institution_short": "고용노동부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "KT알파 쇼핑과 함께하는 가치ㆍ같이 방송 참여기업 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128357",
+   "posted_at": "2026-12-11",
+   "summary": "<p>한국사회적기업진흥원은 KT알파 쇼핑과 연계하여 사회적기업의 판로 개척을 지원하기 위하여 홈쇼핑에 적합한 상품을 공모하오니 관심 있는 기업의 많은 참여 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">​☞&nbsp;홈쇼핑 판매에 적합한 상품을 생산하고 KT알파 쇼핑 자체 상품선정위원회를 통과한 (예비)사회적기업<br></p><p style=\"line-height: 1.8;\">-&nbsp;KT알파 쇼핑 및 '가치&amp;같이' 상생방송 경험이 없는 (예비)",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "market"
+   ],
+   "company_types": [
+    "social_ent"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2027-01-29",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.5,
+   "needs_review": true,
    "type": "support"
   },
   {
@@ -35902,6 +35354,39 @@
    "region": "제주 전역",
    "confidence": 0.5,
    "needs_review": true,
+   "type": "support"
+  },
+  {
+   "id": "31de537be8e9",
+   "institution": "과학기술정보통신부",
+   "institution_short": "과학기술정보통신부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2027년 ICT 학점연계 프로젝트 인턴십 사업 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128350",
+   "posted_at": "2026-12-11",
+   "summary": "<p>과학기술정보통신부와 정보통신기획평가원에서는 2027년도「ICT 학점연계 프로젝트 인턴십」 국내 및 글로벌 과정 운영 계획을 다음과 같이 공고하오니, 동 사업에 참여를 희망하는 기관 및 대학은 관련 규정 및 절차에 따라 신청하여 주시기 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;정보통신융합법 제12조 및 동법 시행령 제12조에 근거한 기업/대학/학생</p><p style=\"line-height: 1.8;\">- 연수업체 : ICT 관련 직",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "employ",
+    "fund"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2027-06-02",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.6,
+   "needs_review": false,
    "type": "support"
   },
   {
@@ -58605,6 +58090,49 @@
    "type": "recruit"
   },
   {
+   "id": "bc9b2c463aca",
+   "institution": "제주관광공사",
+   "institution_short": "JTO",
+   "group": 1,
+   "board": "공지사항",
+   "title": "[유관기관협조] AI(바이브코딩)를 활용한 게임 개발 입문 캠프 수강생 모집",
+   "url": "https://www.ijto.or.kr/korean/Bd/view.php?btable=notice&bno=1597&p=3&lcate=",
+   "posted_at": "2026-11-12",
+   "summary": "미세먼지\n좋음\n28㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n설문조사\n공사소개\n제주",
+   "attachments": [
+    {
+     "name": "[붙임1] 모집 공고문.pdf",
+     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1597&fidx=1"
+    },
+    {
+     "name": "img_1794442348.jpg",
+     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1597&fidx=2"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "tourism",
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": null,
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.5,
+   "needs_review": true,
+   "type": "recruit"
+  },
+  {
    "id": "c11202f36685",
    "institution": "제주평생교육장학진흥원",
    "institution_short": "JILES",
@@ -61729,6 +61257,226 @@
    "age_max": 34,
    "gender": "무관",
    "region": "제주시",
+   "confidence": 0.5,
+   "needs_review": true,
+   "type": "recruit"
+  },
+  {
+   "id": "2780c45f3783",
+   "institution": "제주평생교육장학진흥원",
+   "institution_short": "JILES",
+   "group": 2,
+   "board": "공지사항",
+   "title": "(재)제주문화예술재단 임원(비상임 이사) 모집 공고 안내",
+   "url": "https://www.jiles.or.kr/community/notice/othernews.htm?act=view&seq=13246",
+   "posted_at": "2026-12-11",
+   "summary": "공지사항\n제주평생교육장학진흥원을 소개합니다.\n공지사항\n유관기관 소식\n유관기관 소식\n타기관 소식2021 게시물 상세보기\n제  목\n(재)제주문화예술재단 임원(비상임 이사) 모집 공고 안내\n작성일\n2026-12-11\n조회수\n22 회\n담당자\n관리자\n담당부서\n첨  부\n2. 지원서 등 작성 서식.hwpx (85 KBytes)\n가. 건    명: 제주문화예술재단 비상임 이사 공개모집 공고 홈페이지 게시 요청\n나. 공고기간:\n2026.12.10.(목) ~ 1.6.(금) 17:00\n다. 게시내용: 붙임 공고문 및",
+   "attachments": [
+    {
+     "name": "2. 지원서 등 작성 서식.hwpx (85 KBytes)",
+     "url": "https://www.jiles.or.kr/community/notice/othernews.htm?act=download&seq=13246&no=1"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": null,
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.25,
+   "needs_review": true,
+   "type": "recruit"
+  },
+  {
+   "id": "c6572a36f5e5",
+   "institution": "과학기술정보통신부",
+   "institution_short": "과학기술정보통신부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2026년 하반기 한국방송통신전파진흥원(KCA) 중소기업기술마켓 인증기술ㆍ제품 모집 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128353",
+   "posted_at": "2026-12-11",
+   "summary": "<p>한국방송통신전파진흥원에서는 전파ㆍ방송ㆍ정보통신 산업분야 중소기업의 판로확대 지원을 위해 중소기업기술마켓 인증 획득을 희망하는 우수 기술ㆍ제품을 아래와 같이 모집하오니 기업 관계자 여러분들의 많은 참여 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;KCA와 거래ㆍ협력중인 중소기업 중 중소기업기술마켓 인증 획득을 희망하는 기업</p><p style=\"line-height: 1.8;\">-&nbsp;「중소기업기본법」 제3조에 따른 ‘중소기업 확인",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "tech",
+    "bid"
+   ],
+   "company_types": [
+    "small_biz",
+    "general"
+   ],
+   "biz_types": [
+    "bid"
+   ],
+   "apply_end": null,
+   "always_open": true,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.85,
+   "needs_review": false,
+   "type": "support"
+  },
+  {
+   "id": "d272fecd73da",
+   "institution": "산업통상부",
+   "institution_short": "산업통상부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2026년 해외자원개발 특별융자사업(일반융자 포함) 집행계획 수정 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128351",
+   "posted_at": "2026-12-11",
+   "summary": "<p>해외자원개발사업법 제11조 및 동법 시행령 제11조, 제11조의3의 규정에 따라 「2026년도 해외자원개발 특별융자사업 집행계획」을 다음과 같이 공고합니다.</p><p><br></p><p>☞ 석유개발사업자, 해외광물자원개발사업자 등</p><p><br></p><p>☞ 해당 사업비의 70% 이내 융자 지원</p>",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "loan"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "loan_guarantee"
+   ],
+   "apply_end": null,
+   "always_open": true,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.85,
+   "needs_review": false,
+   "type": "support"
+  },
+  {
+   "id": "958744dddd51",
+   "institution": "중소벤처기업부",
+   "institution_short": "중소벤처기업부",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2027년 중소기업 수출지원사업 통합공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128349",
+   "posted_at": "2026-12-11",
+   "summary": "<p>중소기업의 글로벌시장 진출 활성화를 위한「2027년 중소기업 수출지원사업」을 다음과 같이 공고합니다.</p><p><br></p><p>☞&nbsp;글로벌시장 진출을 희망하는 중소기업 및 소상공인</p><p><br></p><p style=\"line-height: 1.8;\">☞ 중소기업 :&nbsp;수출기반바우처,&nbsp;수출성장패키지,&nbsp;글로벌강소기업 1,000+ 프로젝트,&nbsp;수출컨소시엄,&nbsp;대중소기업 동반진출, 글로벌 온라인시장진출, 해외수출규제대응지원, 글로벌비즈니스센",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "market",
+    "fund",
+    "startup"
+   ],
+   "company_types": [
+    "small_biz",
+    "startup",
+    "farmer_fisher",
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": null,
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.85,
+   "needs_review": false,
+   "type": "support"
+  },
+  {
+   "id": "3c97c9e95b9e",
+   "institution": "지식재산처",
+   "institution_short": "지식재산처",
+   "group": 6,
+   "board": "기업마당",
+   "title": "2026년 IP담보대출연계 지식재산평가지원사업 변경 공고",
+   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128343",
+   "posted_at": "2026-12-11",
+   "summary": "<p>기업이 보유한 지식재산권(IP)의 가치평가를 통하여 지식재산권을 담보로 자금을 조달할 수 있도록 평가비용을 지원하는「2026년 IP담보대출연계 지식재산평가지원 사업」을 다음과 같이 공고합니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞&nbsp;신청일 현재 등록된 특허권을 보유하고 사업화하여 활용하고 있는 국내 등록된 사업자(개인사업자 및 법인사업자)</p><p style=\"line-height: 1.8;\">-&nbsp;중소기업기본법 제2조에 따른 중소기",
+   "attachments": [],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "sectors": [
+    "tech",
+    "fund",
+    "loan"
+   ],
+   "company_types": [
+    "small_biz",
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": null,
+   "always_open": true,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.85,
+   "needs_review": false,
+   "type": "support"
+  },
+  {
+   "id": "c9406b8ab6f6",
+   "institution": "제주관광공사",
+   "institution_short": "JTO",
+   "group": 1,
+   "board": "공지사항",
+   "title": "(~2027.2.2) 2027년 제7회 UN Tourism 최우수 관광마을 예비 마을 공모",
+   "url": "https://www.ijto.or.kr/korean/Bd/view.php?btable=notice&bno=1622&p=1&lcate=",
+   "posted_at": "2027-02-02",
+   "summary": "미세먼지\n좋음\n28㎍/㎥\nLanguage\nLanguage\nKorean\nEnglish\nChinese\nJapanese\nVietnamese\nIndonesian\nThai\nSpanish\ngo\n대메뉴\n정보공개\n사전정보공표\n공공데이터 제공\n공공데이터 신청·활용제안\n경영공시\n정보공개안내\n비공개 세부기준\n알림마당\n공지사항\n계약정보\n채용공고\n보도자료\n관광자료실(제주관광 빅데이터플랫폼)\n개인정보 제3자 제공현황\n고객참여\n제주관광공사에 바란다(적극행정/일반민원)\n제주관광지도 신청\n면세점 입점안내\n설문조사\n공사소개\n제주",
+   "attachments": [
+    {
+     "name": "(서식) 제7회 UN Tourism 최우수 관광마을 공모안내문.hwp",
+     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1622&fidx=1"
+    },
+    {
+     "name": "(첨부) 제7회 UN Tourism 최우수 관광마을 공모 양식.zip",
+     "url": "https://www.ijto.or.kr/korean/Bd/download.php?btable=notice&bno=1622&fidx=2"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-11",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "coop",
+    "tourism",
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": null,
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
    "confidence": 0.5,
    "needs_review": true,
    "type": "recruit"
