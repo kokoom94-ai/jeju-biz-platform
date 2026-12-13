@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T10:45:41",
+ "updated_at": "2026-12-13T08:53:58",
  "items": [
   {
    "id": "9705dc1107fd",
@@ -54427,7 +54427,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000002&menuCd=DOM_000000103003002003&paging=ok&startPage=1&dataSid=1483506&command=update&fileSid=1416883"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-13",
    "ev": 2,
    "sectors": [
@@ -54477,7 +54477,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1483481&command=update&fileSid=1416842"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-13",
    "ev": 2,
    "sectors": [
@@ -54523,7 +54523,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1483563&command=update&fileSid=1417018"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-13",
    "ev": 2,
    "sectors": [
@@ -54565,7 +54565,7 @@
      "url": "https://jejucci.korcham.net/file/dext5uploaddata/2026/(신청서류) 2026년 제주 일용근로자-건설기업 고용안정 지원사업 모집공고.hwp"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-13",
    "ev": 2,
    "sectors": [
