@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-18T23:47:54",
+ "run_at": "2026-12-19T23:15:41",
  "results": [
   {
    "institution": "jto",
@@ -40,13 +40,13 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "공지사항: 0건 진단: 응답 153440자, title='제주연구원', 링크 374개"
+    "공지사항: 0건 진단: 응답 153208자, title='제주연구원', 링크 374개"
    ]
   },
   {
    "institution": "jwfri",
    "found": 4,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -73,8 +73,8 @@
   },
   {
    "institution": "jjedu",
-   "found": 0,
-   "new": 0,
+   "found": 28,
+   "new": 6,
    "errors": []
   },
   {
@@ -154,7 +154,7 @@
   {
    "institution": "bizinfo",
    "found": 102,
-   "new": 5,
+   "new": 0,
    "errors": []
   },
   {
