@@ -1,174 +1,6 @@
 {
- "updated_at": "2026-12-19T23:21:38",
+ "updated_at": "2026-12-20T23:53:53",
  "items": [
-  {
-   "id": "331c589195eb",
-   "institution": "산업통상부",
-   "institution_short": "산업통상부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 KOTRA-이베이 파워셀러 1단계 입점교육 4기 참가기업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125952",
-   "posted_at": "2026-08-31",
-   "summary": "<p>KOTRA는 온라인 수출 지원 수요 증가에 대응하여 유망 소비재 기업의 글로벌 온라인 유통망 입점부터 생존, 파워셀러로 성장하는 전 과정을 지원하는「2026 KOTRA-이베이(eBay) 파워셀러 육성사업 1단계 입점교육 4기」를 모집합니다. 아래와 같이 참가기업을 모집하오니 관심 기업의 많은 신청 부탁드립니다.</p><div><br></div><p>☞ 이베이 유통망에 미입점 상태로 기초 입점교육을 필요로 하는 국내 중소중견기업</p><p><br></p><p style=\"line-height:",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-01",
-   "sectors": [
-    "market"
-   ],
-   "company_types": [
-    "small_biz",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-20",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "248c0f0d45fb",
-   "institution": "중소벤처기업부",
-   "institution_short": "중소벤처기업부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "중동전쟁 피해기업 대상 쇼피 동남아 수출물류 지원사업 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126231",
-   "posted_at": "2026-09-07",
-   "summary": "<p>KOTRA 물류지원실에서는 중동 전쟁 피해기업의 대체 시장 발굴 및 다변화를 위해 글로벌 플랫폼 쇼피(Shopee)와 협업하여「중동전쟁 피해기업 대상 쇼피 동남아 수출물류 지원사업」의 참가기업을 다음과 같이 모집합니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ ’23년~’26년 對중동 22개국 수출실적 보유(또는 ’26년 수출계약 체결) 중소ㆍ중견기업 중 쇼피 입점 셀러</p><p><br></p><p style=\"line-height: 1.8;\">☞&n",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-08",
-   "sectors": [
-    "market",
-    "fund"
-   ],
-   "company_types": [
-    "small_biz",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-20",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.85,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "bad3dfbbbf8e",
-   "institution": "지식재산처",
-   "institution_short": "지식재산처",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 10차 해외 온라인 위조상품 유통 사전진단 서비스 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126329",
-   "posted_at": "2026-09-09",
-   "summary": "<p>해외 진출 기업의 피해구제 및 위조상품 대응 역량 강화를 위한 해외 온라인 위조상품 유통 사전진단 서비스를 다음과 같이 공고합니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ 국내에 사업자 등록이 되어있는 개인사업자 또는 중소ㆍ중견ㆍ대기업</p><p style=\"line-height: 1.8;\">-&nbsp;다음 중 어느 하나에 해당하는 지식재산권을 보유한 기업</p><p style=\"line-height: 1.8;\">ㆍ 해외에서 유효 또는 출원한 지식재",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-11",
-   "sectors": [
-    "tech"
-   ],
-   "company_types": [
-    "small_biz",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-20",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.5,
-   "needs_review": true,
-   "type": "support"
-  },
-  {
-   "id": "15e5b69fa3b2",
-   "institution": "지식재산처",
-   "institution_short": "지식재산처",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 6차 해외 상표 무단선점 심층조사 지원사업 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126327",
-   "posted_at": "2026-09-09",
-   "summary": "<p>해외에서 국내 상표의 무단선점 피해를 예방하고 피해 발생 시 맞춤형 대응 전략을 제공하는&nbsp;「해외 상표 무단선점 심층조사 지원사업」을 다음과 같이 공고합니다.</p><p><br></p><p>☞ 국내 사업자로 등록된 기업으로 해외에서 상표 무단선점 피해가 발생하였거나 피해가 예상되는 중소(개인사업자 포함)ㆍ중견기업</p><p><br></p><p style=\"line-height: 1.8;\">☞ 전문수행기관을 통한 해외 상표 무단선점 종합분석 보고서 및 맞춤형 온라인 상담 지원</p><p",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-11",
-   "sectors": [
-    "market",
-    "fund"
-   ],
-   "company_types": [
-    "small_biz",
-    "general"
-   ],
-   "biz_types": [
-    "grant"
-   ],
-   "apply_end": "2026-09-20",
-   "always_open": false,
-   "age_min": null,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.85,
-   "needs_review": false,
-   "type": "support"
-  },
-  {
-   "id": "0f22fe5bf017",
-   "institution": "문화체육관광부",
-   "institution_short": "문화체육관광부",
-   "group": 6,
-   "board": "기업마당",
-   "title": "2026년 공예 온라인 유통 및 AI 활용 역량 강화 교육프로그램 교육생 모집 공고",
-   "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126458",
-   "posted_at": "2026-09-14",
-   "summary": "<p>「2026 공예 온라인 유통 기획자 양성 교육프로그램 &lt;이커머스 에이블(E-COMMERCE-AI-BLE)&gt;」에서 공예 산업의 온라인 유통 경쟁력을 이끌어갈 공예작가 및 유통사업자를 모집합니다. 본 프로그램은 온라인 이커머스 시장의 급격한 성장과 생성형 AI 기술 확산 속에서, 경력 2년 이상의 공예작가와 유통사업자가 플랫폼 입점, 디지털 마케팅, AI 활용 역량을 갖추도록 지원하는 실무 중심 교육과정으로, 온라인 유통 시장 진입과 확장에 필요한 실전 역량을 체계적으로 함양하는 데 ",
-   "attachments": [],
-   "status": "closed",
-   "crawled_at": "2026-09-14",
-   "sectors": [
-    "employ",
-    "edu"
-   ],
-   "company_types": [
-    "startup",
-    "general"
-   ],
-   "biz_types": [
-    "education"
-   ],
-   "apply_end": "2026-09-20",
-   "always_open": false,
-   "age_min": 19,
-   "age_max": null,
-   "gender": "무관",
-   "region": "제주 전역",
-   "confidence": 0.85,
-   "needs_review": false,
-   "type": "support"
-  },
   {
    "id": "76d6008f94e5",
    "institution": "과학기술정보통신부",
@@ -32739,6 +32571,44 @@
    "type": "bid"
   },
   {
+   "id": "75c395bf487a",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "2027학년도 한림초등학교 영어회화전문강사 채용 공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1490444",
+   "posted_at": "2026-12-21",
+   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2027학년도 한림초등학교 영어회화전문강사 채용 공고 채용공고 상세정보\n제목\n2027학년도 한림초등학교 영어회화전문강사 채용 공고\n학교(부서)명\n한림초등학교\n작성일\n2026-12-21\n공고구분\n채용공고\n연락처\n064-797-3065\n직종구분\n강사\n접수상태\n접수중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당과목(업무)\n영어회화전문강사\n접수기",
+   "attachments": [
+    {
+     "name": "2027학년도 한림초등학교 영어회화전문강사 채용 공고문.hwpx (103 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1490444&command=update&fileSid=1429253"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-20",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": "2026-12-24",
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "hiring"
+  },
+  {
    "id": "4256f7c7ca33",
    "institution": "과학기술정보통신부",
    "institution_short": "과학기술정보통신부",
@@ -55447,7 +55317,7 @@
      "url": "https://www.jiles.or.kr/community/notice/notice.htm?act=download&seq=13119&no=1"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-20",
    "ev": 2,
    "sectors": [
@@ -55485,7 +55355,7 @@
      "url": "https://www.jiles.or.kr/community/notice/notice.htm?act=download&seq=13117&no=1"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-20",
    "ev": 2,
    "sectors": [
@@ -55531,7 +55401,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1483999&command=update&fileSid=1418001"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-20",
    "ev": 2,
    "sectors": [
