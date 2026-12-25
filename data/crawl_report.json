@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-24T00:37:08",
+ "run_at": "2026-12-25T00:30:36",
  "results": [
   {
    "institution": "jto",
@@ -10,7 +10,7 @@
   {
    "institution": "jec",
    "found": 4,
-   "new": 2,
+   "new": 1,
    "errors": []
   },
   {
@@ -40,7 +40,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "공지사항: 0건 진단: 응답 153213자, title='제주연구원', 링크 374개"
+    "공지사항: 0건 진단: 응답 153215자, title='제주연구원', 링크 374개"
    ]
   },
   {
@@ -51,8 +51,8 @@
   },
   {
    "institution": "jiles",
-   "found": 15,
-   "new": 2,
+   "found": 13,
+   "new": 0,
    "errors": []
   },
   {
@@ -60,7 +60,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "고시공고: 0건 진단: 응답 366자, title='no-title', 링크 0개"
+    "고시공고: 0건 진단: 응답 367자, title='no-title', 링크 0개"
    ]
   },
   {
@@ -68,13 +68,13 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "고시공고: 0건 진단: 응답 401자, title='no-title', 링크 0개"
+    "고시공고: 0건 진단: 응답 402자, title='no-title', 링크 0개"
    ]
   },
   {
    "institution": "jjedu",
    "found": 30,
-   "new": 7,
+   "new": 5,
    "errors": []
   },
   {
@@ -82,7 +82,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "공지·입찰: 0건 진단: 응답 401자, title='no-title', 링크 0개"
+    "공지·입찰: 0건 진단: 응답 402자, title='no-title', 링크 0개"
    ]
   },
   {
@@ -122,7 +122,7 @@
   {
    "institution": "jta",
    "found": 14,
-   "new": 2,
+   "new": 3,
    "errors": []
   },
   {
@@ -153,11 +153,9 @@
   },
   {
    "institution": "bizinfo",
-   "found": 0,
-   "new": 0,
-   "errors": [
-    "3회 재시도 실패 — ConnectTimeout: timed out"
-   ]
+   "found": 125,
+   "new": 17,
+   "errors": []
   },
   {
    "institution": "g2b",
@@ -165,9 +163,9 @@
    "new": 0,
    "errors": [
     "작동하는 API 경로 조합 없음 — 아래 조합별 응답 참조",
-    "BidPublicInfoService/PPSSrch: ConnectTimeout timed out",
-    "BidPublicInfoService: ConnectTimeout timed out",
-    "BidPublicInfoService04/PPSSrch: ConnectTimeout timed out"
+    "BidPublicInfoService/PPSSrch: RuntimeError HTTP 403 :: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\"",
+    "BidPublicInfoService: RuntimeError HTTP 403 :: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"SERVICE_KEY_IS_NOT_REGISTERED_ERROR\"",
+    "BidPublicInfoService04/PPSSrch: RuntimeError HTTP 400 :: {\n  \"OpenAPI_ServiceResponse\": {\n    \"cmmMsgHeader\": {\n      \"errMsg\": \"NO_OPENAPI_SERVICE_ERROR\",\n      \"re"
    ]
   }
  ]
