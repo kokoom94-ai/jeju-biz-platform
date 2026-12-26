@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T00:30:36",
+ "run_at": "2026-12-26T00:22:51",
  "results": [
   {
    "institution": "jto",
@@ -10,7 +10,7 @@
   {
    "institution": "jec",
    "found": 4,
-   "new": 1,
+   "new": 0,
    "errors": []
   },
   {
@@ -40,7 +40,7 @@
    "found": 0,
    "new": 0,
    "errors": [
-    "공지사항: 0건 진단: 응답 153215자, title='제주연구원', 링크 374개"
+    "공지사항: 0건 진단: 응답 153157자, title='제주연구원', 링크 374개"
    ]
   },
   {
@@ -74,7 +74,7 @@
   {
    "institution": "jjedu",
    "found": 30,
-   "new": 5,
+   "new": 1,
    "errors": []
   },
   {
@@ -122,7 +122,7 @@
   {
    "institution": "jta",
    "found": 14,
-   "new": 3,
+   "new": 2,
    "errors": []
   },
   {
@@ -153,8 +153,8 @@
   },
   {
    "institution": "bizinfo",
-   "found": 125,
-   "new": 17,
+   "found": 123,
+   "new": 0,
    "errors": []
   },
   {

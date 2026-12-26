@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T00:36:32",
+ "updated_at": "2026-12-26T00:28:22",
  "items": [
   {
    "id": "5cecf64daacd",
@@ -30782,7 +30782,7 @@
    "posted_at": "2026-10-01",
    "summary": "<p>한국표준과학연구원(KRISS)에서 전문가 부족 및 애로기술로 어려움을 겪는 중소기업을 무상으로 지원하여 기업의 부담을 줄이고 기업의 성장을 지원하고자 2027년 「KRISS 기술홈닥터 지원사업」의 참여기업을 다음과 같이 모집하오니, 관심 있는 기업의 많은 참여 바랍니다.</p><p><br></p><p>☞&nbsp;제조중소기업(단, 업태 중 전문, 과학 및 기술서비스업 포함)</p><p><br></p><p style=\"line-height: 1.8;\">☞ 기업 현장 방문 및 기업 담당자 초청을",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-03",
    "sectors": [
     "tech",
@@ -30816,7 +30816,7 @@
    "posted_at": "2026-11-10",
    "summary": "<p>제24회 자동차의 날을 맞이하여 2027년도「자동차ㆍ조선 산업 발전 유공자 포상」중 자동차산업 분야 발전에 기여한 유공자를 발굴하여 그 공로를 기리고자 다음과 같이 공고하오니, 관심 있으신 분들의 많은 신청 바랍니다.</p><p><br></p><p style=\"line-height: 1.8;\">☞ 국내 자동차 및 부품 제조 분야의 업계, 관련 단체, 연구기관, 학계 등 각 분야에서 자동차산업 발전과 국민경제 발전에 현저하게 공헌한 자로서 다음에 해당하는 자 및 단체</p><p style=\"l",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-11",
    "sectors": [
     "edu"
@@ -35186,8 +35186,7 @@
    "status": "open",
    "crawled_at": "2026-12-25",
    "sectors": [
-    "tech",
-    "fund"
+    "tech"
    ],
    "company_types": [
     "small_biz",
@@ -56036,7 +56035,7 @@
      "url": "https://www.jiles.or.kr/community/notice/notice.htm?act=download&seq=13131&no=2"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-27",
    "ev": 2,
    "sectors": [
@@ -56074,7 +56073,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000017&menuCd=DOM_000000103001001000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1484378&command=update&fileSid=1418845"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-27",
    "ev": 2,
    "sectors": [
@@ -56124,7 +56123,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1484484&command=update&fileSid=1419095"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-27",
    "ev": 2,
    "sectors": [
@@ -56174,7 +56173,7 @@
      "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000087&menuCd=DOM_000000105003002001&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1484481&command=update&fileSid=1419087"
     }
    ],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-10-27",
    "ev": 2,
    "sectors": [
@@ -56240,7 +56239,7 @@
    "posted_at": "2026-10-26",
    "summary": "알림마당\n다양한 소식과 정보가 있는\n알림과 소통의 공간\n채용공고\n제주에너지공사 공고 제2026-73호\n2026년 제3회 제주에너지공사 기간제근로자 채용 공고\n2026년 제3회 제주에너지공사 기간제근로자 채용 계획을 아래와 같이 공고합니다.\n2026. 10. 26.\n제주에너지공사 사장\n목록\n알림마당",
    "attachments": [],
-   "status": "open",
+   "status": "closed",
    "crawled_at": "2026-11-01",
    "ev": 2,
    "sectors": [
@@ -63020,8 +63019,7 @@
    "status": "open",
    "crawled_at": "2026-12-25",
    "sectors": [
-    "loan",
-    "startup"
+    "loan"
    ],
    "company_types": [
     "small_biz",
@@ -63156,10 +63154,7 @@
    "crawled_at": "2026-12-25",
    "sectors": [
     "startup",
-    "fund",
-    "loan",
-    "tech",
-    "edu"
+    "fund"
    ],
    "company_types": [
     "small_biz",
@@ -63183,6 +63178,44 @@
    "confidence": 0.85,
    "needs_review": false,
    "type": "support"
+  },
+  {
+   "id": "a8bd9895b69d",
+   "institution": "제주특별자치도교육청",
+   "institution_short": "교육청",
+   "group": 3,
+   "board": "교육청공고",
+   "title": "2027학년도 성모유치원 조리사 채용공고",
+   "url": "https://www.jje.go.kr/board/view.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE%20DESC&paging=ok&startPage=1&dataSid=1491255",
+   "posted_at": "2026-12-25",
+   "summary": "채용정보\n홈\n뉴스/소식\n채용·시험정보\n채용정보\nsns목록\n카카오톡\n페이스북\n트위터\n블로그\n닫기\n인쇄하기\n2027학년도 성모유치원 조리사 채용공고 채용공고 상세정보\n제목\n2027학년도 성모유치원 조리사 채용공고\n학교(부서)명\n성모유치원\n작성일\n2026-12-25\n공고구분\n채용공고\n연락처\n064-792-1004\n직종구분\n기타\n접수상태\n대기중\n※ 접수상태는 참고용이며, 정확한 접수 마감일시는 공고문을 확인하시기 바랍니다.\n채용인원\n1 명\n담당과목(업무)\n조리사\n접수기간\n2026-12-28 부터 2027",
+   "attachments": [
+    {
+     "name": "성모유 2026-5 2027학년도 성모유치원 조리사 채용 공고_261223.pdf (137 kb)",
+     "url": "https://www.jje.go.kr/board/download.jje?boardId=BBS_0000985&menuCd=DOM_000000103003010000&orderBy=REGISTER_DATE DESC&paging=ok&startPage=1&dataSid=1491255&command=update&fileSid=1430753"
+    }
+   ],
+   "status": "open",
+   "crawled_at": "2026-12-26",
+   "ev": 2,
+   "sectors": [
+    "etc"
+   ],
+   "company_types": [
+    "general"
+   ],
+   "biz_types": [
+    "grant"
+   ],
+   "apply_end": null,
+   "always_open": false,
+   "age_min": null,
+   "age_max": null,
+   "gender": "무관",
+   "region": "제주 전역",
+   "confidence": 0.4,
+   "needs_review": true,
+   "type": "hiring"
   },
   {
    "id": "c9406b8ab6f6",
